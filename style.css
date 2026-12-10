@@ -1,0 +1,14 @@
+@font-face { font-family: "Brush"; src: url("brush.ttf") format("truetype"); font-display: swap; }
+:root { color-scheme: dark; --bg: #0a2a1c; --card: #0f3524; --text: #ffffff; --muted: #a9c4b5; --accent: #58d678; --line: #1f4a35; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+main { max-width: 720px; margin: 0 auto; padding: 48px 20px 80px; }
+.brand { font-family: "Brush", cursive; font-size: 40px; line-height: 1.2; margin: 0 0 28px; }
+.brand a { color: var(--text); text-decoration: none; }
+h1 { font-size: 36px; line-height: 1.15; margin: 0 0 12px; letter-spacing: -0.5px; }
+h2 { font-size: 22px; margin: 36px 0 8px; }
+h3 { font-size: 18px; margin: 28px 0 4px; color: var(--accent); }
+a { color: var(--accent); }
+.muted { color: var(--muted); }
+ul { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 14px 20px 14px 38px; }
+li { margin: 6px 0; }
